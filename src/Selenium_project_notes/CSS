@@ -1,0 +1,11 @@
+* CSS stands for "Cascading Style Sheets"
+
+* Defines the style of existing HTML
+
+* CSS cannot be used without HTML
+  You cannot crate an element with CSS.You can only give
+  style to an existing element.(if HTML is the skeleton of
+  person so the CSS can be his clothes like appearance and look)!
+
+* CSS allows you to specify how you want your website to
+look like.

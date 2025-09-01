@@ -1,0 +1,24 @@
+* There are two types of HTML lists.
+
+ #1 - Ordered lists are lists where each item in the list is
+ numbered.
+
+* For example, the list might be a set of steps for a recipe
+that must be performed in order.
+
+* The ordered list is created with the <ol> element/tag.
+
+*Each item in the list is placed between an opening <li> tag
+and closing </li> tag.
+
+=============================================================================
+
+
+ #2 - Unorder lists are lists that begin with bullet point,
+ no nubers.
+
+* The unorder list is created with the <ul> element.
+
+*Each item in the list is placed between an opening <li> tag
+and a closing </li> tag.
+

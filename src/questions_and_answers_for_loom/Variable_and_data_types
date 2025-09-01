@@ -1,0 +1,6 @@
+-What is the variable and what are the different data types in Java?
+ A variabale is  like a container in memory that stores data.
+
+ And in Java two main data type categories:
+   The first one is premetive such as int,double,float,char etc.
+   And the second one is non-primitive data type such as String,Arrays,Classes etc.

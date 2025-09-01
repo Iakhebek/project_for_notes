@@ -1,0 +1,14 @@
+* Forms are basically a container for all of these different
+types of inputs.
+
+* Forms are created using <form> </form> tag.
+
+* Checkboxes, buttons, dropdown menus, and color
+pickers go in form tag.
+
+*Forms are sending data to server or database or whenever
+we set it up to sent.
+
+* The form we create could be just creating a get request.
+
+* Example: Google search, or logins

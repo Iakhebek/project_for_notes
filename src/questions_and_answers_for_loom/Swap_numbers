@@ -1,0 +1,11 @@
+-How to swap to numbers?
+
+
+  i have two variables to swap and i will need one more temp variable :
+   if i have int a and b and we will store 10 to variable a  and 5 to variable b.
+So variable a = 10 and b = 5  and i will need one more temp variable such as c.
+   Then i will store variable a to variable c so i will not lose it when i store new value
+and i will assign variable b to a and the temp value c to variable b so i have swapped
+two values.
+
+

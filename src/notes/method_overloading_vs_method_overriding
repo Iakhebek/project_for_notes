@@ -1,0 +1,19 @@
+
+Override means providing new version of method that already
+exists in parents class
+
+-------
+
+Override means create multiple methods with the same name
+in the same class but with the different parameters
+
+
+-----------
+
+The main difference between them :
+
+Overloading the same name but the parameters are different
+
+--------
+
+Overriding has to be the same name and the same parameters and has to be  inheritanced

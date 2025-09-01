@@ -1,0 +1,19 @@
+* To add an image into the page you need to use <img> element.
+This is a self closing element.
+
+* It needs to carry the following atrribute:
+
+* src : This tells the browser where it can find the image file.
+
+* alt : Stand for the name of the image but it is optional.
+
+* MAC
+ #1 - Right click pn the file
+ #2 - Click "Get info"
+ #3 - Copy from "Where" section:/User/cybertekchicago.......
+
+* Windows
+ #1 - Right click on the file
+ #2 - Go to "Properties"
+ #3 - Go to "Security" tab from the top of the page
+ #4 - Copy path from there and paste where needed

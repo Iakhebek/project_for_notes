@@ -1,0 +1,31 @@
+A method is a block of code inside a class that preforms
+an action or returns a value.It is used after an object is
+created.
+
+A constructor is a special method used to create and
+initialize an object of a class.It runs automatically
+when you use 'new'.
+
+       Difference between Method & Constructor.
+        Constructor      |       Method
+ Purpose :
+  Creates and intializes an  |Performs an action or returns
+object.                      | a result.
+                             |
+  Name :
+   Same as the class name.   |Any name you choose.
+                             |
+  Return Type :
+    No return type           |Must have a return type
+                             | (even void).
+  Called When :
+   Called automatically when |Called manualy using the
+using 'new'.                 |object.
+                             |
+ Can be called again?
+  No - only once when object |Yes - as many times needed.
+is created.                  |
+                             |
+ Default version?
+  Yes - if you don't write   |No - you must define it
+one, Java adds it.           | yourself.

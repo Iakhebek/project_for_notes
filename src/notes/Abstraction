@@ -1,0 +1,3 @@
+Abstraction is the process of hiding the implementation details
+of the functions from the user.It can be achieved only through
+abstract class or interface.

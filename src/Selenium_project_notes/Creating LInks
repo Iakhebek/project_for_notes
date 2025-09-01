@@ -1,0 +1,10 @@
+* Links are created using the <a> tag. (anchor)
+
+* User can click on anything between the opening <a> tag and
+the closing </a> tag.
+
+* You specify which page you want to link to using the href attribute
+
+* What does href stands for?
+
+* Hypertext Reference

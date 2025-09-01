@@ -1,0 +1,487 @@
+* What is Automation? (by defenition)
+
+* Definition#1: The use of machines and technology to make
+processes run on their own without manpower.
+
+* Definition#2: Automation is the technology by which a process
+or procedure is performed with minimal human assistance
+
+* Basically if there is a simple process that is just repeating
+itself, and you take out human interruption you automate it.
+
+======================================================================
+
+****
+ Before automate the test cases the tester has to go to
+that application  apply the test cases manually if it is
+positive and works properly you can run automated test cases.
+****
+
+======================================================================
+
+  Performance testing
+* It is not possible to perform performance
+testing manually.No company can hire 10000
+people to perform load testing insted you can do
+automation performance testing and
+it can be done by creating many virtual users.
+
+======================================================================
+
+* Interview QT:
+
+---> How long do you think it will take you to automate?
+
+ - You can not answer directly to this question you got ask details like
+#How big is this application?
+#How many modules does it have?
+#Which parts are priority then maybe i can focus on priority ones
+and maybe i can give estimate for priority parts but i can not give you
+an estimate just based on this question.
+
+#2 Tell me about your frame work?
+
+======================================================================
+
+*Automation process
+
+#1 Test tool selection.
+#2 Define the scope of automation.
+#3 Planning,design, and development
+#4 Test execution
+#5 Maintenance
+
+======================================================================
+
+* Automation tools
+
+#1 UFT: Formerly known as QTP. It was the market leader.Costly.
+#2 Rational Robot: It is an IBM tool used to automate tests.Costly.
+#3 Worksoft...
+#4 TestComplete...
+#5 Protractor...
+#6 Watir
+#7 Selenium : It is an open source WebApp Automation Tool.
+
+===================================================================
+
+* How to Choose an automation tool ?
+
+* Tool selection is one the biggest challenges to be tackled before going for automation
+
+* First identify the requirements ecplore various tools and its capabilities
+
+* Set the expectation from the tool and go for proof of concept
+
+   ( Proof of concept: Basically you create a pilot to test if it is working well or not.)
+
+=========================================================================
+
+* What should we pay attantion in a Selenium method?
+
+  - #1 What does this method do?
+  - #2 What does this method return? Does it have a return type?
+  - #3 Does it accept argument?
+  - #4 Does it throw a specific EXCEPTION?
+
+=============================================================================
+
+
+---> .get(STRING URL) method ?
+
+  - #1 What does this method do?
+     - This method will get the given URL in an already opened browser.
+
+  - #2 What does this method return? Does it have a return type?
+     - This method does not have a return type.
+
+  - #3 Does it accept argument?
+     - Yes.
+     - It accepts a String arg for URL.
+
+  - #4 Does it throw a specific EXCEPTION?
+     - IllegalArgumentException if not provided with correcr https: URL
+
+===============================================================================
+
+---> Basic navigations:
+
+   - We combine .navigate() method with some other methods to achiece basic navigations.
+
+   - navigate().forward(); -->this will go to forward page (if any)
+   - navigate().back();    -->this will go to back page (if any)
+   - navigate().refresh(); -->this will go to refresh the page
+   - navigate().to();      -->this will go to given URL (just like. get() method)
+
+=================================================================================
+
+-->.getTitle();
+
+  - #1 What does this method do?
+     - This method will get the title of the current page.
+
+  - #2 What does this method return? Does it have a return type?
+     - Yes, it returns a String.
+     - It will return the current title as a String.
+
+  - #3 Does it accept argument?
+     - No,it does not accept any arguments.
+
+  - #4 Does it throw a specific EXCEPTION?
+     - No.
+
+============================================================================
+
+* Thread.sleep()
+   - This is not Selenium method
+   - It comes from Java, and it will basically stop the execution of the code for given duration
+   - If we pass 2000 milliseconds, it will wait/stop for 2 seconds.
+
+============================================================================
+
+---> . getCurrentUrl();
+
+  - #1 What does this method do?
+     - This method gets the URL of the current page
+
+  - #2 What does this method return? Does it have a return type?
+     - Yes, it will return String.
+     - It will return the current URL as a String.
+
+  - #3 Does it accept argument?
+     - NO, it does not accept any argument
+
+  - #4 Does it throw a specific EXCEPTION?
+     - NO.
+
+
+================================================================================
+
+---> driver.manage().window().maximize();
+
+   -this line will maximize the currently opened browser.
+   -this is the line that will work for both Max and Windows.
+
+=================================================================================
+
+--> driver.close();
+     - this method will close the currently focused window/tabs.
+
+--> driver.quit();
+     - this will close all of the currently opened windows/tabs.
+     - this will also end the session.
+
+==================================================================================
+
+What is a session?
+  - A new session is created every time we run our selenium code.
+  - We can end the session using driver.quit() method, or it will naturally end when the code
+  execution is done.
+
+
+===================================================================================
+What is Selenium?
+  - Selenium is basically a bunch of libraries that allows us to automate browsers.
+  - In simple terms, Selenium is bunch of jar files (libraries)
+  - We use the jar files to automate browsers
+
+==================================================================================
+
+
+* What is Maven?
+  - Maven is a build automation tool.
+  - Maven  comes with certain folder and file structures.
+
+==================================================================================
+
+* What is a build?
+  - Build is repeating steps when we create a maven project.
+  - And also some other repeating steps until we deploy the project.
+
+- Maven is not tool for TESTERS.
+
+=================================================================================
+
+--> The frame work:
+      - selenium-project
+        - src
+          - main : developers write their application code in this folder
+          - test : developers write their tests
+      - pom.xml : this file is the most important file in a maven project
+        - we can control(add,remove,change) our dependencies and their versions
+
+        - .idea : IntelliJ is keeping the project preferences in this folder
+        - target : The compiled code of our project is kept in this foldere.
+            - We won't see this folder unless we run our code, and we turn the settings from "gear icon."
+              - gear icon > tree appearance > show excluded files
+
+=============================================================================
+
+--> What is pom.xml file?
+        - pom = "project object model"
+        - xml = "extensible mark up languge"
+
+        - "pom.xml" file is the most important file in maven project.
+        - We manage (add,remove,change) version of our dependencies.
+
+
+===========================================================================
+--> IS Maven for testers?
+  - No.
+
+===========================================================================
+
+
+--> What version of Selenium you are using in your current project?
+  - 4.34.0
+
+
+===========================================================================
+
+--> If developers using both "main", and "test" folders, where will we write our
+"automation code" ?
+
+   - Testers and developers are not working on the same project.
+   - As SDET, you will create your own project and automate test cases in that project.
+
+
+============================================================================
+
+--> What is the dependency?
+     - Dependencies are just jar files.
+     - We add dependencies to pom.xml file, and maven automatically downloads our jar
+     files in the version.
+
+=============================================================================
+
+--> What is the Jar file itself ?
+    - A jar file is used to package and distribute Java applicaations or libraries in
+ a single file .
+
+=============================================================================
+
+--> Where do we get our "expect data" from ?
+
+    - Documentation
+    - Requirement documents
+
+=============================================================================
+
+--> Where do we get our actual data from ?
+
+   - We get th actual data from the browser after we do our testing.
+
+
+-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+
+Day2_locators_getText_getAttribute
+
+-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+
+
+
+
+* To be able to locate web element and do any action on it using Selenium, we have some
+steps to follow.
+
+  1 - Locate the web element we want to work on.
+  2 - To locate the web element, we need to use some methods coming from Selenium library.
+         - findElement(locator)
+         - locators
+  3 - After locating, we can select what kind of action we will do, and use its method
+   from selenium library.
+
+
+================================================================================
+
+--> .findElement();
+
+           - #1 What does this method do?
+               - It finds and returns a SINGLE element.
+
+            - #2 What does this method return? Does it have a return type?
+               - It accepts locators as Arguments, that will allow this method to find given
+               elemnt.
+
+            - #3 Does it accept argument?
+               - Its return type is: WebElement.
+
+            - #4 Does it throw a specific EXCEPTION?
+               - It throws "NoSuchElementException" if it cannot find the web element with
+               given locator for any reason.
+                   - If you provide incorrect locator
+                   - If your page is opening slow compared to your browser
+
+===================================================================================
+
+
+- .sendKeys() method:
+     - This method accepts String as argument.
+     - It will send this String argument into the already located web element.
+
+
+===================================================================================
+
+
+- .click();
+     - This method just clicks to the already located web element.
+     - This does not accept any argument, just clicks.
+
+
+=====================================================================================
+--> What is a locator?
+    - Locators are set of methods coming from Selenium library, that allows us to
+    locate web elements in different ways.
+    - We have 8 locators coming from Selenium library.
+
+=====================================================================================
+
+ #1 - linkText :
+        - LinkText locators will go throught the whole page, checking the texts of all <a>
+        tags, and returning the matching web element.
+        - It accepts a String as a the text of the web element we are trying to locate.
+        - It will look throught the whole HTML code for Exact match in the HTML.
+        - IT will return the FIRST matching result.
+
+   ex :
+           <a class="nav-link" href="/">HOME</a>
+
+  syntax :
+
+          driver.findElement(By.linkText("Home")).click;
+
+============================================================================================
+
+--> Second locator - partialLinkText:
+    - linkText locator will go through the whole page, checking the texts of all <a>
+    tags, and returning the partial matching web element.
+    - It accepts a String as a the text of the web element we are trying to locate.
+    - It will look throught the whole HTML code for Exact match in the HTML.
+    - It will return the First matching result.
+
+     ex :
+               <a class="nav-link" href="/">Google Search</a>
+
+      syntax :
+
+              driver.findElement(By.partialLinkText("Google")).click;
+              driver.findElement(By.partialLinkText("Search")).click;
+              driver.findElement(By.partialLinkText("Google Search")).click;
+
+      *** All of the 3 sytaxes provided above can return the same web element.
+
+===================================================================================
+
+
+--> The third locator is name locator
+            - name locator uses the "name" attribute's value to locate the web element.
+            - It will go through the entire HTML, checking the name attributes' values.
+            - It will return the first matching result.
+            - "name" attribute's value does not have to be unique.
+
+     ex:
+      <div name="hp58"></div>
+
+      syntax:
+
+        driver.findElement(By.name("hp58"));
+
+=====================================================================================
+
+The fourth locator is "id" :
+
+         - id locator uses the "id" attribute's value to locate the web element.
+         - It will go through the entire HTML, checking the id attributes' values.
+         - Id attribute's value MUST BE UNIQUE.
+
+       ex:
+            <div name="hp58" id"jk56"></div>
+
+            syntax:
+
+              driver.findElement(By.id("jk56"));
+
+=====================================================================================
+
+The fifth locator is "className":
+
+    - className locator uses the "class" attribute's value to locate the web element.
+    - It will go through the entire HTML, checking the name attributes' values.
+    - It will return the first matching result.
+    - It doesn't have to be unique.So use it carefully.
+
+   ex:
+       <div name="hp58" id="jk56"  class="pl99"></div>
+
+            syntax:
+
+                 driver.findElement(By.className("pl99"));
+
+=====================================================================================
+
+The sixth locator is "tagName" :
+
+      - It will find and return the first matching web element with the given tag name
+      - It does not have many use cases.
+      - useful maybe if the web page is very small, or if we are trying to return multiple web
+      elements using findElements method.
+
+      ex:
+         <div name="hp58" id"jk56" class="pl99"></div>
+
+      syntax:
+
+         driver.findElement(By.tagName("div"));
+
+
+
+===============================================================================
+
+--> getText();
+
+     - getText() method will get the text of the given web element.
+     - this method can only get the text from in between the opening tag and closing tag.
+     - <openingTag> TEXT </closingTag>
+
+     ex :  <a href="https://something.com"> GOOGLE SEARCH</a>
+
+    driver.findElement(By.linkText("GOOGLE SEARCH"));
+      ->this line returns me the web element
+      -> Return type as; WebElement .
+
+      driver.findElement(By.linkText("GOOGLE SEARCH")).getText();
+        - this line will return the text of the given web element.
+        - Return type as; String
+
+--------------------------------------------------------------------------------
+
+  --> getAttribute("attributeName");
+     - getAttribute() will get the value of the given attribute on a given web element
+     - It accepts a String argument as the attribute we want to get the value od
+     - Return type as; String
+
+       ex:
+              <div name="hp58" id"jk56" class="pl99"></div>
+
+           syntax:
+
+              driver.findElement(By.tagName("div")); -->this line will return the WebElement
+
+              driver.findElement(By.tagName("div")).getAttribute("name");--> hp58
+              driver.findElement(By.tagName("div")).getAttribute("id");--> jk56
+              driver.findElement(By.tagName("div")).getAttribute("class");--> pl99
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

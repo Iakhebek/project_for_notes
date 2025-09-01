@@ -1,0 +1,7 @@
+* To add line break inside the middle of a paragraph,use the line
+break tag
+
+<br />
+
+* To create a break between themes,add a horizontal rule between
+sections using <hr /> tag.

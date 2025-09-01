@@ -1,0 +1,30 @@
+* The input tag creates interactive controls. The "type"
+attribute determines the type of input.
+
+* <Input>
+
+* The <input> element is used to create several different
+from controls.The value of the type attribute determines what
+kind of input they will be creating.
+
+* <form>
+     <p>Username;
+        <input type"text" name="username">
+     </p>
+</form>
+
+
+* type="text"
+* When the type attribute has a value of text, it creates a
+single line text input.
+* name
+* When users enter information into a form, the server needs
+to know which form control each piece of data was entered into.
+
+*type="password"
+*When the type attribute has a value of password it creates a text
+box that acts just like a single-line text input,except the characters
+are blocked out.
+* name
+* The name attribute indicates the name of the password input
+which, is sent to the server with the password the user enters.

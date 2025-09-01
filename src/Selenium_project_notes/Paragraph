@@ -1,0 +1,8 @@
+How to write HTML paragraphs?
+
+* To create a paragraph,user surround the words that
+make up hte paragraph with an opening <p> tag and closing </p>
+tag.
+
+*  <p> is also a block element.It takes its own line itself
+by default.

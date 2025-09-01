@@ -1,0 +1,15 @@
+* The <table> element  is used to add tables to web page.
+
+* A table is drawn out row by row. Each row is created with
+the <tr> element.
+
+* Inside each row there are a number of cells represented by the
+<td> element( or <th> if it is a header).
+
+* You can make cells of a table span more than one row or
+coloumn using the rowspan and colspan attributes.
+
+*The table is paired tag.
+
+*To make box/table you need to use <thead></thead> for the
+header part and for the body part <tbody></tbody> for the rest.

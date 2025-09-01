@@ -1,0 +1,36 @@
+SDLC stands for Sowfware development life cycle
+-----------------------
+It is the structure process that software teams use to design,test, and deliver
+software system efficiently and with quality.
+----------
+
+SDLC has 6 steps
+
+----------
+So the first step is requirement analysis
+
+  The main thing is here to understand what user and customer and gather needed requirments
+to build needed software.
+--------
+2 step is design
+
+  It is the step that plans how the software will work a internally and extranally.
+--------
+The third step is development implementation
+
+ In this stage developers write the actual code based on the design
+--------
+
+ The next step is testing the software that was developed to make sure everything
+as expected and bug-free.
+
+---------
+
+The fifth step is deployment
+  It is the stage where make the software available to users.
+
+---------------
+
+And the last step is maintanance
+  Keep the software running smothly after release.
+

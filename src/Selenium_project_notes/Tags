@@ -1,0 +1,16 @@
+* Tags act like containers.They tell you something about the
+information that lies between their openings and closings.
+
+* Tags are how HTML defines different areas and sections of the
+document of a web browser would call interpret.
+
+* There are two types of tags:
+
+* The first ones are paired tags:
+Consists of two parts.Opening tag and closing tag.
+ ex: <div> </div>
+
+* Unpaired tags : also known as Self-closing tags
+ Consists of only one part.No closing tag required.
+ <br>
+ <img/>

@@ -1,0 +1,12 @@
+ - #1 Have you built a framework from scratch? Can you tell me about your framework?
+ - #2 Tell me about Selenium WebDriver. What is it and how do you use it ?
+ - #3 They shared a link with me, it had 5 buttons. When you click on each button, it lights
+        up and turns blue and goes off again.They asked: How would you write a logic to click
+            on all five web elements?
+ -#4 Then they asked me to inspect one of the buttons and write an Xpath to locate it.
+ -#5 They then sent me this: "sendkeys() method". And asked me to show how i would use it.
+        He wanted me to write a syntax for it, or whatever it is that we do with sendKeys().
+ -#6 Can you tell me the steps for connecting to database?
+ -#7 Can you tell me the difference between Absolute XPath and Relative XPath.
+
+

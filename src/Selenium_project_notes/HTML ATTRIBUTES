@@ -1,0 +1,5 @@
+* Attribute provide additional information for that specific
+web element only.
+
+* They appear in the oppening tag of the element and are made
+up of two parts: a name and a value, separated by an equal sign.
