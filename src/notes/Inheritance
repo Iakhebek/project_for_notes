@@ -1,3 +1,14 @@
 Inheritance is process of creation IS relationship or super
 and sub relationship among the classes so sub class can inherit
 from the super class
+
+
+Which places are you using OOP consept in your framework?
+
+----> Encapsulation --> We will give example Driver class and we used private WebDriver instance and used public getDriver() in order to get the driver object
+
+----> Inheritance --> We had a abstract BasePage class and we put the common elements and methods in it we extended that class from the other pages
+
+----> Abstraction --> we used Webdriver , TakeScreenshot and JavaScriptExecuter interfaces and we used abstract BasePage class
+
+----> Polymorphism --> we used WebDriver driver=new ChromeDriver(); and WebDriver driver=new FirefoxDriver(); we used same reference in order to use one reference against different browser inside the Driver class
